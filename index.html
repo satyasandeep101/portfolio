@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandeep Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:50px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:15px;
+    width:60%;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#38bdf8;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.section-title{
+    font-size:35px;
+    margin-bottom:30px;
+    color:#38bdf8;
+}
+
+.skills-container,
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sandeep</h1>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I'm <span>Sandeep</span></h2>
+    <p>
+        Java Full Stack Developer passionate about building web applications and learning new technologies.
+    </p>
+
+    <button class="btn">Download Resume</button>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a passionate Java developer with knowledge in Java, Spring Boot, HTML, CSS, JavaScript and SQL.
+            I enjoy developing web applications and solving real-world problems.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+        <div class="card">Java</div>
+        <div class="card">Spring Boot</div>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">SQL</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-container">
+
+        <div class="card">
+            <h3>Appointment Booking System</h3>
+            <p>Spring Boot based web application for booking appointments.</p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>CRUD application using Java and MySQL.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="card">
+        <p>Email: sandeep@email.com</p>
+        <p>LinkedIn: linkedin.com/in/sandeep</p>
+        <p>GitHub: github.com/sandeep</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sandeep Portfolio</p>
+</footer>
+
+</body>
+</html>
